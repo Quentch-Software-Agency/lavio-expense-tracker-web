@@ -187,10 +187,6 @@ export default function ResetPasswordPage() {
               Your password has been successfully changed. You can now sign in
               to your LAVIO account using your new password.
             </p>
-
-            <Link href="/login" className="primary-button">
-              Go to Login
-            </Link>
           </div>
         ) : !validLink ? (
           <div className="error-content">

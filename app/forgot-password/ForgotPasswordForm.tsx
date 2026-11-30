@@ -37,12 +37,7 @@ export default function ForgotPasswordForm() {
       setLoading(true);
 
       try {
-        const { error } = await supabase.auth.resetPasswordForEmail(
-          validEmail,
-          {
-            redirectTo: `${window.location.origin}/auth/callback?next=/reset-password`,
-          },
-        );
+        const { error } = await supabase.auth.resetPasswordForEmail(validEmail);
 
         if (error) {
           setError(error.message);
@@ -74,9 +69,7 @@ export default function ForgotPasswordForm() {
     setLoading(true);
 
     try {
-      const { error } = await supabase.auth.resetPasswordForEmail(validEmail, {
-        redirectTo: `${window.location.origin}/auth/callback?next=/reset-password`,
-      });
+      const { error } = await supabase.auth.resetPasswordForEmail(validEmail);
 
       if (error) {
         setError(error.message);

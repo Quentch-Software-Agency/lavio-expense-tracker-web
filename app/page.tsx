@@ -197,15 +197,19 @@ export default function Home() {
     <main>
       <header className="site-header">
         <Brand />
-        <nav aria-label="Main navigation">
+
+        <nav className="desktop-nav" aria-label="Main navigation">
           <Link href="#features">Features</Link>
           <Link href="#screenshots">App preview</Link>
           <Link href="/contact">Contact Us</Link>
           <Link href="/privacy-policy">Privacy Policy</Link>
         </nav>
-        <Link className="header-cta" href="#download">
+
+        <Link className="header-cta desktop-cta" href="#download">
           Get the app <ArrowUpRight size={15} />
         </Link>
+
+        <MobileNav />
       </header>
 
       <section className="hero">

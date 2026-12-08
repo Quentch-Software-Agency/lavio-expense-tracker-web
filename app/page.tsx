@@ -25,6 +25,7 @@ import {
   Smartphone,
 } from "lucide-react";
 import Link from "next/link";
+import MobileNav from "@/components/MobileNav";
 
 const features = [
   {

@@ -181,11 +181,6 @@ function PhoneMockup({
             sizes="(max-width: 700px) 55vw, 260px"
             className="phone-screenshot"
           />
-          <div className="phone-empty">
-            <Smartphone size={24} />
-            <span>Add {label.toLowerCase()} screenshot</span>
-            <code>{src}</code>
-          </div>
         </div>
       </div>
       <span className="phone-label">{label}</span>
@@ -326,17 +321,21 @@ export default function Home() {
           </div>
         </div>
       </section>
-
       <section className="ticker">
-        <span>TRACK WITH CLARITY</span>
-        <b>✳</b>
-        <span>PLAN WITH CONFIDENCE</span>
-        <b>✳</b>
-        <span>GROW AT YOUR PACE</span>
-        <b>✳</b>
-        <span>100% FREE, ALWAYS</span>
+        <div className="ticker-track">
+          {[0, 1].map((group) => (
+            <div className="ticker-content" key={group}>
+              <span>TRACK WITH CLARITY</span>
+              <b>✳</b>
+              <span>PLAN WITH CONFIDENCE</span>
+              <b>✳</b>
+              <span>GROW AT YOUR PACE</span>
+              <b>✳</b>
+              <span>100% FREE, ALWAYS</span>
+            </div>
+          ))}
+        </div>
       </section>
-
       <section className="section features-section" id="features">
         <div className="section-intro">
           <SectionLabel>EVERYTHING IN ONE PLACE</SectionLabel>
@@ -474,10 +473,6 @@ export default function Home() {
               <em>beautifully organised.</em>
             </h2>
           </div>
-          <p>
-            Real app screens, right where you need them. Add your screenshots to
-            the public folder and they’ll sit inside these phone mockups.
-          </p>
         </div>
         <div className="phones-stage">
           <div className="phone-deco deco-one" />

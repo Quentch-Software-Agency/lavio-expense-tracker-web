@@ -1516,4 +1516,167 @@ body {
 }
 
 
+/* Mobile ticker */
+@media (max-width: 700px) {
+  .ticker {
+    display: flex;
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    gap: 28px;
+  }
+
+  .ticker span,
+  .ticker b {
+    flex-shrink: 0;
+  }
+
+  .ticker {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .ticker span,
+  .ticker b {
+    animation: none;
+  }
+
+  .ticker {
+    position: relative;
+  }
+}
+
+
+@media (max-width: 700px) {
+  .ticker {
+    overflow: hidden;
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .ticker-track {
+    display: flex;
+    width: max-content;
+    animation: ticker-scroll 22s linear infinite;
+  }
+
+  .ticker-content {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 24px;
+    padding-right: 24px;
+  }
+
+  .ticker-content span,
+  .ticker-content b {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+
+  .ticker-content b {
+    display: inline-block;
+  }
+
+  @keyframes ticker-scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
+}
+
+
+/* Desktop ticker */
+.ticker {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.ticker-track {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.ticker-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+}
+
+.ticker-content:nth-child(2) {
+  display: none;
+}
+
+.ticker-content span {
+  white-space: nowrap;
+}
+
+.ticker-content b {
+  flex-shrink: 0;
+}
+
+/* Mobile ticker */
+@media (max-width: 700px) {
+  .ticker-track {
+    width: max-content;
+    justify-content: flex-start;
+    animation: ticker-scroll 22s linear infinite;
+  }
+
+  .ticker-content {
+    width: auto;
+    flex-shrink: 0;
+    justify-content: flex-start;
+    gap: 18px;
+    padding-right: 18px;
+  }
+
+  .ticker-content:nth-child(2) {
+    display: flex;
+  }
+
+  @keyframes ticker-scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+
+@media (max-width: 700px) {
+  .ticker-content:nth-child(2)::before {
+    content: "✳";
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 14px;
+    height: 14px;
+    font-size: 14px;
+    line-height: 1;
+    font-weight: 700;
+    margin-right: 18px;
+  }
+}
+
 @import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap");
